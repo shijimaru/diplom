@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-indigo-400: #7872B9;
+  --color-indigo-500: #7872B9;
+  --color-indigo-600: #6862C1;
+  --color-indigo-700: #5650AE;
+  --color-indigo-950: #7872B9;
+  --color-gray-600: #4D4D52;
+  --color-gray-1: #edf3f8;
+
+  --color-page-bg: #F9FCFF;
+
+  --font-sans: "Montserrat", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-page-bg);
+    color: #1F2937;
+    -webkit-font-smoothing: antialiased;
+  }
+}
